@@ -3,7 +3,7 @@
 Web Geliştirme (JavaScript) eğitimi proje yönergesine göre hazırlanmış, **React + TypeScript + Tailwind CSS** ile geliştirilmiş bir görev (TODO) uygulamasıdır. Veriler tarayıcının **LocalStorage** alanında saklanır; sunucu gerektirmez ve **Netlify** üzerinde doğrudan yayına alınabilir.
 
 📦 **GitHub:** https://github.com/eylemkurt/gorev-takip  
-🔗 **Canlı Demo:**https://gorev-takip-ycj8.netlify.app
+🔗 **Canlı Demo:** https://gorev-takip-ycj8.netlify.app
 
 ![Uygulama ekran görüntüsü](docs/screenshot.png)
 
